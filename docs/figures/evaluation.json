@@ -1,0 +1,348 @@
+{
+  "ppo_vs_sac_her": {
+    "ppo_sparse": {
+      "checkpoint": "Gymnasium_Pick_Place_0/PPO/PPO_Gymnasium_Pick_Place_0_1498a_00000_0_2023-07-25_13-30-46/checkpoint_001000",
+      "episode_steps": 100,
+      "successes": 2,
+      "episodes": 100,
+      "rate": 0.02,
+      "ci95": [
+        0.006,
+        0.07
+      ],
+      "training_timesteps": 512000,
+      "last_share_of_steps_at_goal": 0.04,
+      "max_share_of_steps_at_goal": 0.08
+    },
+    "ppo_dense_1": {
+      "checkpoint": "R3L-LOGS/PPO/PPO_Gymnasium_Pick_Place_0_Dense_ad38a_00000_0_2023-07-27_17-50-22/checkpoint_005000",
+      "episode_steps": 100,
+      "successes": 3,
+      "episodes": 100,
+      "rate": 0.03,
+      "ci95": [
+        0.01,
+        0.085
+      ]
+    },
+    "ppo_dense_2": {
+      "checkpoint": "R3L-LOGS/PPO/PPO_Gymnasium_Pick_Place_0_Dense_df6f8_00000_0_2023-07-28_10-19-37/checkpoint_005000",
+      "episode_steps": 100,
+      "successes": 3,
+      "episodes": 100,
+      "rate": 0.03,
+      "ci95": [
+        0.01,
+        0.085
+      ]
+    },
+    "sac_her": {
+      "model": "Notebooks/her_Fetch-PickAndPlace_env.zip",
+      "episode_steps": 50,
+      "successes": 46,
+      "episodes": 100,
+      "rate": 0.46,
+      "ci95": [
+        0.366,
+        0.557
+      ]
+    },
+    "sac_her_at_ppo_budget": {
+      "timesteps": 512000,
+      "training_success": 0.2,
+      "share_of_steps_at_goal": 0.136
+    },
+    "sac_her_last_share_of_steps_at_goal": 0.296,
+    "no_action_baseline_successes_100_steps": 3
+  },
+  "reach": {
+    "model": "Notebooks/her_Fetch-Reach_env02.zip",
+    "training_timesteps": 30000,
+    "training_success_at_saved_model": 1.0,
+    "last_recorded_training_timesteps": 30000,
+    "last_recorded_training_success": 1.0,
+    "first_step_training_success_50": 11400,
+    "first_step_training_success_90": 13600,
+    "evaluated_on": "new layouts, seeds 10000-10099",
+    "own_distribution_deterministic": {
+      "successes": 100,
+      "episodes": 100,
+      "rate": 1.0,
+      "ci95": [
+        0.963,
+        1.0
+      ]
+    },
+    "own_distribution_sampled": {
+      "successes": 100,
+      "episodes": 100,
+      "rate": 1.0,
+      "ci95": [
+        0.963,
+        1.0
+      ]
+    },
+    "no_action_baseline": 0.05
+  },
+  "push": {
+    "model": "SAC+HER_Multi-Task_Fetch-Push_32-MPI/best_model.zip",
+    "training_timesteps": 16896000,
+    "training_success_at_saved_model": 0.93,
+    "last_recorded_training_timesteps": 19470400,
+    "last_recorded_training_success": 0.71,
+    "first_step_training_success_50": 7905600,
+    "first_step_training_success_90": 13833600,
+    "evaluated_on": "new layouts, seeds 10000-10099",
+    "own_distribution_deterministic": {
+      "successes": 87,
+      "episodes": 100,
+      "rate": 0.87,
+      "ci95": [
+        0.79,
+        0.922
+      ]
+    },
+    "own_distribution_sampled": {
+      "successes": 88,
+      "episodes": 100,
+      "rate": 0.88,
+      "ci95": [
+        0.802,
+        0.93
+      ]
+    },
+    "no_action_baseline": 0.05
+  },
+  "repeated": {
+    "model": "Notebooks/her_Fetch-PickAndPlace-Single-Task_Dense_env.zip",
+    "training_timesteps": 500000,
+    "training_success_at_saved_model": 0.95,
+    "last_recorded_training_timesteps": 500000,
+    "last_recorded_training_success": 0.95,
+    "first_step_training_success_50": 257600,
+    "first_step_training_success_90": 347600,
+    "evaluated_on": "training layout (seed 960)",
+    "own_distribution_deterministic": {
+      "successes": 100,
+      "episodes": 100,
+      "rate": 1.0,
+      "ci95": [
+        0.963,
+        1.0
+      ]
+    },
+    "own_distribution_sampled": {
+      "successes": 100,
+      "episodes": 100,
+      "rate": 1.0,
+      "ci95": [
+        0.963,
+        1.0
+      ]
+    },
+    "no_action_baseline": 0.0,
+    "generalisation": {
+      "by_layout": {
+        "Training layout (sampled actions)": {
+          "successes": 100,
+          "episodes": 100,
+          "rate": 1.0,
+          "ci95": [
+            0.963,
+            1.0
+          ]
+        },
+        "New layouts, goal on table (46)": {
+          "successes": 5,
+          "episodes": 46,
+          "rate": 0.10869565217391304,
+          "ci95": [
+            0.047,
+            0.23
+          ]
+        },
+        "New layouts, goal in the air (54)": {
+          "successes": 0,
+          "episodes": 54,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.066
+          ]
+        },
+        "All new layouts (100)": {
+          "successes": 5,
+          "episodes": 100,
+          "rate": 0.05,
+          "ci95": [
+            0.022,
+            0.112
+          ]
+        }
+      },
+      "new_layouts_block_lifted": 1,
+      "new_layouts_successes_with_block_lifted": 0,
+      "block_offsets_m": [
+        0.01,
+        0.02,
+        0.03,
+        0.05,
+        0.08,
+        0.12
+      ],
+      "success_block_moved": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9375,
+        0.75
+      ],
+      "goal_offsets_m": [
+        0.02,
+        0.05,
+        0.08,
+        0.12
+      ],
+      "success_goal_moved_sideways": [
+        1.0,
+        1.0,
+        0.8125,
+        0.1875
+      ],
+      "goal_heights_m": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "success_goal_raised": [
+        1.0,
+        1.0,
+        0.3125,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "varying": {
+    "model": "Notebooks/her_Fetch-PickAndPlace_env.zip",
+    "training_timesteps": 2000000,
+    "training_success_at_saved_model": 0.43,
+    "last_recorded_training_timesteps": 1540600,
+    "last_recorded_training_success": 0.43,
+    "first_step_training_success_50": 985800,
+    "first_step_training_success_90": null,
+    "evaluated_on": "new layouts, seeds 10000-10099",
+    "own_distribution_deterministic": {
+      "successes": 46,
+      "episodes": 100,
+      "rate": 0.46,
+      "ci95": [
+        0.366,
+        0.557
+      ]
+    },
+    "own_distribution_sampled": {
+      "successes": 45,
+      "episodes": 100,
+      "rate": 0.45,
+      "ci95": [
+        0.356,
+        0.548
+      ]
+    },
+    "no_action_baseline": 0.03,
+    "generalisation": {
+      "by_layout": {
+        "Training layout (sampled actions)": {
+          "successes": 90,
+          "episodes": 100,
+          "rate": 0.9,
+          "ci95": [
+            0.826,
+            0.945
+          ]
+        },
+        "New layouts, goal on table (46)": {
+          "successes": 45,
+          "episodes": 46,
+          "rate": 0.9782608695652174,
+          "ci95": [
+            0.887,
+            0.996
+          ]
+        },
+        "New layouts, goal in the air (54)": {
+          "successes": 1,
+          "episodes": 54,
+          "rate": 0.018518518518518517,
+          "ci95": [
+            0.003,
+            0.098
+          ]
+        },
+        "All new layouts (100)": {
+          "successes": 46,
+          "episodes": 100,
+          "rate": 0.46,
+          "ci95": [
+            0.366,
+            0.557
+          ]
+        }
+      },
+      "new_layouts_block_lifted": 1,
+      "new_layouts_successes_with_block_lifted": 1,
+      "block_offsets_m": [
+        0.01,
+        0.02,
+        0.03,
+        0.05,
+        0.08,
+        0.12
+      ],
+      "success_block_moved": [
+        0.875,
+        0.875,
+        0.9375,
+        0.9375,
+        0.8125,
+        0.6875
+      ],
+      "goal_offsets_m": [
+        0.02,
+        0.05,
+        0.08,
+        0.12
+      ],
+      "success_goal_moved_sideways": [
+        0.9375,
+        0.9375,
+        0.75,
+        0.875
+      ],
+      "goal_heights_m": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "success_goal_raised": [
+        1.0,
+        0.6875,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "new_layouts_goal_on_table": 46,
+  "fetchpush_tensorboard_run_last_success": 0.8500000238418579
+}
